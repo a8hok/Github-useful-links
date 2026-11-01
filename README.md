@@ -9,6 +9,7 @@ Table of Contents
 - [`Leetcode`](#leetcode)
 - [`Java`](#java)
 - [`Coding patterns`](`#Coding-patterns`)
+- [`Books`](`#Books`)
 
 
 
@@ -33,3 +34,6 @@ Table of Contents
 
 ## `Coding Patterns`
 - [https://github.com/Chanda-Abdul/Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews](https://github.com/Chanda-Abdul/Several-Coding-Patterns-for-Solving-Data-Structures-and-Algorithms-Problems-during-Interviews)<br>
+
+## `Books`
+- [https://github.com/EbookFoundation/free-programming-books/tree/main](https://github.com/EbookFoundation/free-programming-books/tree/main)<br>
