@@ -42,3 +42,6 @@ Table of Contents
 
 ## `Python Bootcamp`
 - [https://github.com/krishnaik06/Complete-Python-Bootcamp](https://github.com/krishnaik06/Complete-Python-Bootcamp)<br>
+
+## Github links
+- [https://read.vijayasekhardeepak.com/p/week-30-5-open-source-github-repositories-every-developer-should-know-in-2026?via=dailydev](https://read.vijayasekhardeepak.com/p/week-30-5-open-source-github-repositories-every-developer-should-know-in-2026?via=dailydev)<br>
